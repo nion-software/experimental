@@ -245,6 +245,7 @@ class AsyncWizardUIHandler(Declarative.Handler):
         self.property_changed_event.fire('current_step_title')
         self.property_changed_event.fire('current_step_description')
         self.property_changed_event.fire('ui_stack_current_index')
+        self.property_changed_event.fire('output_field_visible')
         self.cancel_button_visible = False
         self.restart_enabled = True
         if visible:
